@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Steel & Mild Steel Works | CMK FABRICATION</title>
+    <meta name="description" content="CMK Fabrication offers custom steel and mild steel works as per your requirement. Pergolas, spiral staircases, decorative grills, and more in Chennai.">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/views.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <style>
+        .custom-showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;}
+        @media(max-width:1024px){.custom-showcase{grid-template-columns:repeat(2,1fr);}}
+        @media(max-width:600px){.custom-showcase{grid-template-columns:1fr;}}
+        .showcase-card{position:relative;overflow:hidden;border-radius:var(--border-radius-lg);height:350px;}
+        .showcase-card img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s;}
+        .showcase-card:hover img{transform:scale(1.1);}
+        .showcase-label{position:absolute;bottom:0;left:0;width:100%;padding:1.5rem;background:linear-gradient(transparent,rgba(0,0,0,0.85));font-family:var(--font-heading);font-size:1.5rem;color:#fff;}
+        .process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:4rem;}
+        @media(max-width:768px){.process-steps{grid-template-columns:repeat(2,1fr);}}
+        .step-card{text-align:center;padding:2rem;background:rgba(255,255,255,0.03);border-radius:var(--border-radius-md);position:relative;}
+        .step-number{font-family:var(--font-heading);font-size:4rem;color:rgba(255,107,0,0.15);position:absolute;top:10px;right:15px;}
+    </style>
+</head>
+<body>
+    <div id="custom-cursor" class="custom-cursor"><div class="cursor-dot"></div><svg class="cursor-svg" viewBox="0 0 24 24"><path d="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 1,1 4,12A8,8 0 0,1 12,4M12,10A2,2 0 1,0 14,12A2,2 0 0,0 12,10Z"/></svg></div>
+    <div class="transition-overlay"><div class="transition-branding">CUSTOM WORK</div><div class="loader-bar-container"><div class="loader-bar"><div class="loader-spark"></div></div></div></div>
+
+    <nav class="navbar scrolled">
+        <a href="index.html" class="brand-logo"><svg viewBox="0 0 24 24"><path d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.5 21.82C12.18 22 11.82 22 11.5 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.5 2.18C11.66 2.09 11.83 2.05 12 2.05C12.17 2.05 12.34 2.09 12.5 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5M12 4.15L5 8.09L12 12.04L19 8.09L12 4.15Z"/></svg> CMK</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About Us</a><a href="services.html" class="nav-link">Services</a><a href="gallery.html" class="nav-link">Gallery</a><a href="blog.html" class="nav-link">Blog</a><a href="pricing.html" class="nav-link">Pricing</a><a href="custom-work.html" class="nav-link active">Custom Work</a><a href="contact.html" class="nav-link">Contact</a>
+        </div>
+        <a href="tel:+916382936199" class="nav-cta cursor-hover">Get Quote</a>
+        <div class="menu-toggle cursor-hover"><span></span><span></span><span></span></div>
+    </nav>
+
+    <main data-scroll-container>
+        <section class="section section-darker" style="padding-top:15rem;padding-bottom:5rem;">
+            <div class="container text-center fade-up">
+                <h1 style="font-size:clamp(2.5rem,5vw,5rem);">CUSTOM STEEL &<br><span class="text-orange">MILD STEEL WORKS</span></h1>
+                <p style="margin:1rem auto 0;max-width:700px;font-size:1.3rem;color:#fff;">We Also Do Custom Steel & Mild Steel Works as Per Your Requirement</p>
+            </div>
+            <div class="divider-diagonal"></div>
+        </section>
+
+        <!-- Showcases -->
+        <section class="section">
+            <div class="container">
+                <h2 class="text-center fade-up" style="margin-bottom:3rem;">What We Can Create</h2>
+                <div class="custom-showcase">
+                    <div class="showcase-card fade-up cursor-hover">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop" alt="Pergola" loading="lazy">
+                        <div class="showcase-label">Pergolas & Canopies</div>
+                    </div>
+                    <div class="showcase-card fade-up cursor-hover">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Spiral Staircase" loading="lazy">
+                        <div class="showcase-label">Spiral Staircases</div>
+                    </div>
+                    <div class="showcase-card fade-up cursor-hover">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" alt="Door Frame" loading="lazy">
+                        <div class="showcase-label">Door Frames</div>
+                    </div>
+                    <div class="showcase-card fade-up cursor-hover">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop" alt="Decorative Grills" loading="lazy">
+                        <div class="showcase-label">Decorative Grills</div>
+                    </div>
+                    <div class="showcase-card fade-up cursor-hover">
+                        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&h=400&fit=crop" alt="Burglar Bars" loading="lazy">
+                        <div class="showcase-label">Burglar Bars</div>
+                    </div>
+                    <div class="showcase-card fade-up cursor-hover">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&h=400&fit=crop" alt="Steel Structures" loading="lazy">
+                        <div class="showcase-label">Steel Structures</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section class="section section-darker">
+            <div class="container">
+                <h2 class="text-center fade-up">Our Custom Process</h2>
+                <div class="process-steps fade-up">
+                    <div class="step-card cursor-hover">
+                        <div class="step-number">01</div>
+                        <h3 style="color:var(--accent-orange);margin-bottom:1rem;">Consultation</h3>
+                        <p style="font-size:0.95rem;">Share your vision — sketches, photos, measurements, or just an idea. We'll discuss feasibility and materials.</p>
+                    </div>
+                    <div class="step-card cursor-hover">
+                        <div class="step-number">02</div>
+                        <h3 style="color:var(--accent-orange);margin-bottom:1rem;">Design & Quote</h3>
+                        <p style="font-size:0.95rem;">We create a detailed design mockup and provide a transparent quote based on material weight and complexity.</p>
+                    </div>
+                    <div class="step-card cursor-hover">
+                        <div class="step-number">03</div>
+                        <h3 style="color:var(--accent-orange);margin-bottom:1rem;">Fabrication</h3>
+                        <p style="font-size:0.95rem;">Our skilled craftsmen bring your design to life with precision cutting, welding, and finishing in our workshop.</p>
+                    </div>
+                    <div class="step-card cursor-hover">
+                        <div class="step-number">04</div>
+                        <h3 style="color:var(--accent-orange);margin-bottom:1rem;">Installation</h3>
+                        <p style="font-size:0.95rem;">On-site installation with quality checks. We ensure perfect fit, structural integrity, and a clean finish.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section fade-up" style="padding:10rem 0;">
+            <div class="container text-center">
+                <h2 style="font-size:clamp(2.5rem,5vw,4rem);">Have a Unique Steel Project?</h2>
+                <p style="margin:1rem auto 3rem;max-width:700px;font-size:1.2rem;color:#fff;">No project is too big or too small. Share your requirements and we'll make it happen.</p>
+                <div class="flex justify-center gap-2" style="flex-wrap:wrap;">
+                    <a href="contact.html" class="btn btn-primary cursor-hover">Request Custom Quote</a>
+                    <a href="https://wa.me/916382936199?text=Hi%20CMK%2C%20I%20need%20custom%20fabrication%20work" target="_blank" class="btn btn-outline cursor-hover" style="border-color:#25D366;color:#25D366;">WhatsApp Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a href="index.html" class="footer-logo"><svg viewBox="0 0 24 24"><path d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.5 21.82C12.18 22 11.82 22 11.5 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.5 2.18C11.66 2.09 11.83 2.05 12 2.05C12.17 2.05 12.34 2.09 12.5 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5M12 4.15L5 8.09L12 12.04L19 8.09L12 4.15Z"/></svg> CMK</a><p style="font-size:0.9rem;max-width:300px;margin-bottom:2rem;">Chennai's trusted partner for SS & MS fabrication.</p></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Services</h4><a href="service-ss-gates.html" class="footer-link">SS GATES</a><a href="service-ms-gates.html" class="footer-link">MS GATES</a><a href="service-railings.html" class="footer-link">RAILINGS</a><a href="service-shed.html" class="footer-link">SHED WORK</a></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Company</h4><a href="about.html" class="footer-link">About Us</a><a href="gallery.html" class="footer-link">Gallery</a><a href="pricing.html" class="footer-link">Pricing</a><a href="contact.html" class="footer-link">Contact</a></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Contact Info</h4><p style="font-size:0.9rem;"><strong>Phone:</strong> +91 63829 36199</p><p style="font-size:0.9rem;"><strong>Location:</strong> Chennai, Tamil Nadu</p></div>
+            </div>
+            <div class="footer-bottom"><div>CMK FABRICATION © 2025 | All Rights Reserved.</div><div>Made in Chennai</div></div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

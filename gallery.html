@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | CMK FABRICATION — 300+ Project Showcase</title>
+    <meta name="description" content="Browse 300+ completed projects — SS Gates, MS Gates, Railings, Window Grills, Shed Work and Custom Fabrication by CMK Fabrication Chennai.">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/views.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <style>
+        /* Gallery-specific styles */
+        .gallery-filters{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-bottom:4rem;}
+        .filter-btn{font-family:var(--font-heading);font-size:1.25rem;padding:0.6rem 1.8rem;border:1px solid rgba(192,192,192,0.2);background:transparent;color:var(--text-muted);cursor:pointer;transition:all var(--transition-fast);text-transform:uppercase;}
+        .filter-btn:hover,.filter-btn.active{background:var(--accent-orange);color:#fff;border-color:var(--accent-orange);}
+
+        .masonry-grid{columns:4;column-gap:1.5rem;}
+        @media(max-width:1200px){.masonry-grid{columns:3;}}
+        @media(max-width:768px){.masonry-grid{columns:2;}}
+        @media(max-width:480px){.masonry-grid{columns:1;}}
+
+        .gallery-item{break-inside:avoid;margin-bottom:1.5rem;position:relative;border-radius:var(--border-radius-md);overflow:hidden;cursor:pointer;}
+        .gallery-item img{width:100%;display:block;transition:transform 0.6s ease;}
+        .gallery-item:hover img{transform:scale(1.05);}
+        .gallery-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.8) 0%,transparent 60%);opacity:0;transition:opacity var(--transition-fast);display:flex;flex-direction:column;justify-content:flex-end;padding:1.5rem;}
+        .gallery-item:hover .gallery-overlay{opacity:1;}
+        .gallery-tag{font-family:var(--font-heading);font-size:0.85rem;color:var(--accent-orange);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.3rem;}
+        .gallery-cta{font-family:var(--font-heading);font-size:1.1rem;color:#fff;}
+
+        /* Lightbox */
+        .lightbox{display:none;position:fixed;inset:0;z-index:20000;background:rgba(0,0,0,0.95);justify-content:center;align-items:center;}
+        .lightbox.active{display:flex;}
+        .lightbox-img{max-width:90vw;max-height:85vh;object-fit:contain;border-radius:8px;}
+        .lightbox-close{position:absolute;top:2rem;right:2rem;font-size:2.5rem;color:#fff;cursor:pointer;z-index:20001;font-family:var(--font-heading);}
+        .lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);font-size:3rem;color:#fff;cursor:pointer;padding:1rem;z-index:20001;background:rgba(255,107,0,0.2);border-radius:50%;}
+        .lightbox-prev{left:2rem;}
+        .lightbox-next{right:2rem;}
+        .load-more-btn{display:block;margin:3rem auto;font-family:var(--font-heading);font-size:1.5rem;padding:1rem 3rem;background:transparent;border:2px solid var(--accent-orange);color:var(--accent-orange);cursor:pointer;transition:all var(--transition-fast);}
+        .load-more-btn:hover{background:var(--accent-orange);color:#fff;}
+    </style>
+</head>
+<body>
+    <div id="custom-cursor" class="custom-cursor"><div class="cursor-dot"></div><svg class="cursor-svg" viewBox="0 0 24 24"><path d="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 1,1 4,12A8,8 0 0,1 12,4M12,10A2,2 0 1,0 14,12A2,2 0 0,0 12,10Z"/></svg></div>
+    <div class="transition-overlay"><div class="transition-branding">GALLERY</div><div class="loader-bar-container"><div class="loader-bar"><div class="loader-spark"></div></div></div></div>
+
+    <nav class="navbar scrolled">
+        <a href="index.html" class="brand-logo"><svg viewBox="0 0 24 24"><path d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.5 21.82C12.18 22 11.82 22 11.5 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.5 2.18C11.66 2.09 11.83 2.05 12 2.05C12.17 2.05 12.34 2.09 12.5 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5M12 4.15L5 8.09L12 12.04L19 8.09L12 4.15Z"/></svg> CMK</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About Us</a><a href="services.html" class="nav-link">Services</a><a href="gallery.html" class="nav-link active">Gallery</a><a href="blog.html" class="nav-link">Blog</a><a href="pricing.html" class="nav-link">Pricing</a><a href="custom-work.html" class="nav-link">Custom Work</a><a href="contact.html" class="nav-link">Contact</a>
+        </div>
+        <a href="tel:+916382936199" class="nav-cta cursor-hover">Get Quote</a>
+        <div class="menu-toggle cursor-hover"><span></span><span></span><span></span></div>
+    </nav>
+
+    <main data-scroll-container>
+        <section class="section section-darker" style="padding-top:15rem;padding-bottom:5rem;">
+            <div class="container text-center fade-up">
+                <h1 style="font-size:clamp(3rem,6vw,6rem);">PROJECT GALLERY</h1>
+                <p style="margin:0 auto;max-width:700px;">Browse through 300+ completed projects across Chennai. From elegant SS gates to heavy-duty industrial sheds.</p>
+            </div>
+            <div class="divider-diagonal"></div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <!-- Filter Tabs -->
+                <div class="gallery-filters fade-up">
+                    <button class="filter-btn active cursor-hover" data-filter="all">All</button>
+                    <button class="filter-btn cursor-hover" data-filter="ss-gates">SS Gates</button>
+                    <button class="filter-btn cursor-hover" data-filter="ms-gates">MS Gates</button>
+                    <button class="filter-btn cursor-hover" data-filter="railings">Railings</button>
+                    <button class="filter-btn cursor-hover" data-filter="grills">Grills</button>
+                    <button class="filter-btn cursor-hover" data-filter="windows">Windows</button>
+                    <button class="filter-btn cursor-hover" data-filter="sheds">Sheds</button>
+                    <button class="filter-btn cursor-hover" data-filter="custom">Custom Works</button>
+                </div>
+
+                <!-- Masonry Grid (populated by JS) -->
+                <div class="masonry-grid" id="gallery-grid"></div>
+                <button class="load-more-btn cursor-hover" id="load-more">Load More Projects</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Overlay -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-close cursor-hover" id="lightbox-close">✕</div>
+        <div class="lightbox-nav lightbox-prev cursor-hover" id="lightbox-prev">‹</div>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Project Image">
+        <div class="lightbox-nav lightbox-next cursor-hover" id="lightbox-next">›</div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a href="index.html" class="footer-logo"><svg viewBox="0 0 24 24"><path d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.5 21.82C12.18 22 11.82 22 11.5 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.5 2.18C11.66 2.09 11.83 2.05 12 2.05C12.17 2.05 12.34 2.09 12.5 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5M12 4.15L5 8.09L12 12.04L19 8.09L12 4.15Z"/></svg> CMK</a><p style="font-size:0.9rem;max-width:300px;margin-bottom:2rem;">Chennai's trusted partner for SS & MS fabrication.</p></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Services</h4><a href="service-ss-gates.html" class="footer-link">SS GATES</a><a href="service-ms-gates.html" class="footer-link">MS GATES</a><a href="service-railings.html" class="footer-link">RAILINGS</a><a href="service-shed.html" class="footer-link">SHED WORK</a></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Company</h4><a href="about.html" class="footer-link">About Us</a><a href="gallery.html" class="footer-link">Gallery</a><a href="pricing.html" class="footer-link">Pricing</a><a href="contact.html" class="footer-link">Contact</a></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Contact Info</h4><p style="font-size:0.9rem;"><strong>Phone:</strong> +91 63829 36199</p><p style="font-size:0.9rem;"><strong>Location:</strong> Chennai, Tamil Nadu</p></div>
+            </div>
+            <div class="footer-bottom"><div>CMK FABRICATION © 2025 | All Rights Reserved.</div><div>Made in Chennai</div></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

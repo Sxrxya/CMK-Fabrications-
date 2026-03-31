@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparent Pricing | CMK FABRICATION</title>
+    <meta name="description" content="Upfront, transparent pricing for all CMK Fabrication services. SS Gates ₹450/kg, MS Gates ₹110/kg, Railings ₹250/sq.ft, and more.">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/views.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <style>
+        .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;}
+        @media(max-width:1024px){.pricing-grid{grid-template-columns:repeat(2,1fr);}}
+        @media(max-width:600px){.pricing-grid{grid-template-columns:1fr;}}
+        .price-card{background:linear-gradient(135deg,rgba(255,255,255,0.03) 0%,rgba(255,255,255,0.01) 100%);border:1px solid rgba(192,192,192,0.1);border-radius:var(--border-radius-lg);padding:3rem 2.5rem;text-align:center;position:relative;overflow:hidden;transition:all var(--transition-smooth);}
+        .price-card:hover{transform:translateY(-10px);border-color:var(--accent-orange);box-shadow:0 20px 50px rgba(255,107,0,0.15);}
+        .price-card.featured{border-color:var(--accent-orange);background:linear-gradient(135deg,rgba(255,107,0,0.08) 0%,rgba(255,107,0,0.02) 100%);}
+        .price-card.featured::before{content:'MOST POPULAR';position:absolute;top:20px;right:-30px;background:var(--accent-orange);color:#fff;font-family:var(--font-heading);font-size:0.85rem;padding:0.3rem 2rem;transform:rotate(45deg);letter-spacing:0.1em;}
+        .price-amount{font-family:var(--font-heading);font-size:4rem;color:var(--accent-orange);margin:1.5rem 0 0.5rem;}
+        .price-unit{font-size:1rem;color:var(--text-muted);margin-bottom:2rem;}
+        .price-features{text-align:left;margin:2rem 0;}
+        .price-features li{padding:0.8rem 0;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--text-muted);font-size:0.95rem;display:flex;align-items:center;gap:0.75rem;}
+        .price-features li::before{content:'✓';color:var(--accent-orange);font-weight:bold;font-size:1.2rem;}
+        .price-note{background:rgba(255,107,0,0.1);border:1px dashed var(--accent-orange);border-radius:var(--border-radius-md);padding:2rem;text-align:center;margin-top:3rem;}
+    </style>
+</head>
+<body>
+    <div id="custom-cursor" class="custom-cursor"><div class="cursor-dot"></div><svg class="cursor-svg" viewBox="0 0 24 24"><path d="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 1,1 4,12A8,8 0 0,1 12,4M12,10A2,2 0 1,0 14,12A2,2 0 0,0 12,10Z"/></svg></div>
+    <div class="transition-overlay"><div class="transition-branding">PRICING</div><div class="loader-bar-container"><div class="loader-bar"><div class="loader-spark"></div></div></div></div>
+
+    <nav class="navbar scrolled">
+        <a href="index.html" class="brand-logo"><svg viewBox="0 0 24 24"><path d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.5 21.82C12.18 22 11.82 22 11.5 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.5 2.18C11.66 2.09 11.83 2.05 12 2.05C12.17 2.05 12.34 2.09 12.5 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5M12 4.15L5 8.09L12 12.04L19 8.09L12 4.15Z"/></svg> CMK</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About Us</a><a href="services.html" class="nav-link">Services</a><a href="gallery.html" class="nav-link">Gallery</a><a href="blog.html" class="nav-link">Blog</a><a href="pricing.html" class="nav-link active">Pricing</a><a href="custom-work.html" class="nav-link">Custom Work</a><a href="contact.html" class="nav-link">Contact</a>
+        </div>
+        <a href="tel:+916382936199" class="nav-cta cursor-hover">Get Quote</a>
+        <div class="menu-toggle cursor-hover"><span></span><span></span><span></span></div>
+    </nav>
+
+    <main data-scroll-container>
+        <section class="section section-darker" style="padding-top:15rem;padding-bottom:5rem;">
+            <div class="container text-center fade-up">
+                <h1 style="font-size:clamp(3rem,6vw,6rem);">TRANSPARENT PRICING</h1>
+                <p style="margin:0 auto;max-width:700px;">No hidden costs. No surprises. We believe in upfront, honest pricing for all our fabrication services.</p>
+            </div>
+            <div class="divider-diagonal"></div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="pricing-grid">
+                    <!-- SS Gates -->
+                    <div class="price-card fade-up cursor-hover featured">
+                        <h3>Stainless Steel Gates</h3>
+                        <div class="price-amount">₹450</div>
+                        <div class="price-unit">per kilogram</div>
+                        <ul class="price-features">
+                            <li>304/316 Grade SS Available</li>
+                            <li>Corrosion Resistant Finish</li>
+                            <li>Swing, Sliding & Telescopic</li>
+                            <li>Custom Designs Welcome</li>
+                            <li>Free Site Visit & Measurement</li>
+                            <li>Installation Included</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary cursor-hover w-full" style="display:block;">Get Quote</a>
+                    </div>
+
+                    <!-- MS Gates -->
+                    <div class="price-card fade-up cursor-hover">
+                        <h3>Mild Steel Gates</h3>
+                        <div class="price-amount">₹110</div>
+                        <div class="price-unit">per kilogram</div>
+                        <ul class="price-features">
+                            <li>High-Tensile MS Bars</li>
+                            <li>Powder Coat / Enamel Finish</li>
+                            <li>Swing & Sliding Available</li>
+                            <li>Intricate Pattern Options</li>
+                            <li>Free Site Visit & Measurement</li>
+                            <li>Installation Included</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary cursor-hover w-full" style="display:block;">Get Quote</a>
+                    </div>
+
+                    <!-- Railings -->
+                    <div class="price-card fade-up cursor-hover">
+                        <h3>Railings</h3>
+                        <div class="price-amount">₹250</div>
+                        <div class="price-unit">per square foot</div>
+                        <ul class="price-features">
+                            <li>SS & MS Options</li>
+                            <li>Glass Infill Available</li>
+                            <li>Staircase, Balcony, Terrace</li>
+                            <li>Safety Code Compliant</li>
+                            <li>Free Measurement</li>
+                            <li>Installation Included</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary cursor-hover w-full" style="display:block;">Get Quote</a>
+                    </div>
+
+                    <!-- Window Grills -->
+                    <div class="price-card fade-up cursor-hover">
+                        <h3>Window Grills</h3>
+                        <div class="price-amount">₹110</div>
+                        <div class="price-unit">per kilogram</div>
+                        <ul class="price-features">
+                            <li>MS Security Grills</li>
+                            <li>Modern & Traditional Designs</li>
+                            <li>Mosquito Mesh Integration</li>
+                            <li>Powder Coated Finish</li>
+                            <li>Free Measurement</li>
+                            <li>Installation Included</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary cursor-hover w-full" style="display:block;">Get Quote</a>
+                    </div>
+
+                    <!-- MS Railings -->
+                    <div class="price-card fade-up cursor-hover">
+                        <h3>MS Railings</h3>
+                        <div class="price-amount">₹110</div>
+                        <div class="price-unit">per kilogram</div>
+                        <ul class="price-features">
+                            <li>Budget Friendly Option</li>
+                            <li>High-Rise Suitable</li>
+                            <li>Decorative Patterns</li>
+                            <li>Rust-Proof Coating</li>
+                            <li>Free Measurement</li>
+                            <li>Installation Included</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary cursor-hover w-full" style="display:block;">Get Quote</a>
+                    </div>
+
+                    <!-- Shed Work -->
+                    <div class="price-card fade-up cursor-hover">
+                        <h3>Shed Work</h3>
+                        <div class="price-amount">₹140</div>
+                        <div class="price-unit">per square foot</div>
+                        <ul class="price-features">
+                            <li>MS Framework Structure</li>
+                            <li>C-Purlin & Z-Purlin</li>
+                            <li>Premium Roofing Sheets</li>
+                            <li>Parking, Factory & Terrace</li>
+                            <li>Free Site Survey</li>
+                            <li>Installation Included</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary cursor-hover w-full" style="display:block;">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="price-note fade-up">
+                    <h3 style="color:var(--accent-orange);margin-bottom:1rem;">Custom Steel & Mild Steel Works</h3>
+                    <p style="margin-bottom:1rem;color:#fff;">Need something not listed above? We fabricate any steel or mild steel item as per your requirement.</p>
+                    <p style="margin-bottom:0;font-size:1.1rem;color:var(--accent-orange);">Pricing quoted based on design complexity, material, and dimensions. <a href="contact.html" style="color:#fff;text-decoration:underline;">Contact us for a free estimate.</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a href="index.html" class="footer-logo"><svg viewBox="0 0 24 24"><path d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.5 21.82C12.18 22 11.82 22 11.5 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.5 2.18C11.66 2.09 11.83 2.05 12 2.05C12.17 2.05 12.34 2.09 12.5 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5M12 4.15L5 8.09L12 12.04L19 8.09L12 4.15Z"/></svg> CMK</a><p style="font-size:0.9rem;max-width:300px;margin-bottom:2rem;">Chennai's trusted partner for SS & MS fabrication.</p></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Services</h4><a href="service-ss-gates.html" class="footer-link">SS GATES</a><a href="service-ms-gates.html" class="footer-link">MS GATES</a><a href="service-railings.html" class="footer-link">RAILINGS</a><a href="service-shed.html" class="footer-link">SHED WORK</a></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Company</h4><a href="about.html" class="footer-link">About Us</a><a href="gallery.html" class="footer-link">Gallery</a><a href="pricing.html" class="footer-link">Pricing</a><a href="contact.html" class="footer-link">Contact</a></div>
+                <div><h4 style="color:#fff;margin-bottom:1.5rem;">Contact Info</h4><p style="font-size:0.9rem;"><strong>Phone:</strong> +91 63829 36199</p><p style="font-size:0.9rem;"><strong>Location:</strong> Chennai, Tamil Nadu</p></div>
+            </div>
+            <div class="footer-bottom"><div>CMK FABRICATION © 2025 | All Rights Reserved.</div><div>Made in Chennai</div></div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
